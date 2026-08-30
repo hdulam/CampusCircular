@@ -95,13 +95,11 @@ fun CampusCircularContent(
             allCategories.forEach { category ->
                 Button(
                     onClick = { onCategorySelected(category) },
-                    modifier = Modifier.padding(end = 8.dp)
                 ) {
                     Text(if (category == selectedCategory) "• $category" else category)
                 }
             }
         }
-        Spacer(modifier = Modifier.height(8.dp))
 
         Button(onClick = { onAvailableOnlyChange(!availableOnly) }) {
             Text(if (availableOnly) "Solo disponibles: SI" else "Solo disponibles: NO")
@@ -110,7 +108,6 @@ fun CampusCircularContent(
 
         if (visibleResources.isEmpty()) {
             Box(
-                modifier = Modifier.fillMaxWidth().padding(24.dp),
                 contentAlignment = Alignment.Center
             ) {
                 Text("No hay items para los filtros seleccionados")
