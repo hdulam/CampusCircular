@@ -16,7 +16,7 @@ fun sampleResources(): List<Resource> = listOf(
         category = "electronico",
         lender = "Juan",
         isAvailable = false,
-        note = null
+        note = "Tiene apple pencil"
     ),
     Resource(
         id = 1,
@@ -24,7 +24,7 @@ fun sampleResources(): List<Resource> = listOf(
         category = "electronico",
         lender = "Fernanda",
         isAvailable = true,
-        note = null
+        note = "Carga al 20%"
     ),
     Resource(
         id = 2,
