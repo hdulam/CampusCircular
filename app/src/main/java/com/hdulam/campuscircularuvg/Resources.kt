@@ -1,4 +1,4 @@
-package com.hdulam.campuscircular
+package com.hdulam.campuscircularuvg
 
 data class Resource(
     val id: Int,
